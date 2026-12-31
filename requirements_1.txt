@@ -1,7 +1,0 @@
-numpy
-opencv-python
-torch
-ultralytics
-mediapipe
-sounddevice
-imageio-ffmpeg
